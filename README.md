@@ -1,9 +1,8 @@
-```markdown
-# scRNAseq-system-immunology-demo
+# scRNAseq-system-immunology-demo-2026101412
 
 ## Project overview
 
-This repository contains R scripts for single-cell RNA sequencing (scRNA-seq) data analysis and basic immune system exploration. It is designed for medical and biology students to practice reproducible data analysis workflows.
+This repository contains R scripts for a basic scRNA-seq analysis workflow using Seurat. The project is designed for medical omics and systems immunology research, especially for immune cell heterogeneity analysis, quality control, clustering and marker gene visualization.
 
 ## Research field
 
@@ -13,13 +12,15 @@ Medical omics and systems immunology.
 
 This demo contains two R scripts:
 
-1. `scripts/01_create_seurat_object.R` — Load 10X Genomics scRNA-seq data and create a Seurat object.
-2. `scripts/02_qc_cluster_marker.R` — Perform quality control, normalization, clustering, and marker gene identification.
+1. `01_create_seurat_object.R`  
+   Load 10X Genomics scRNA-seq data and create a Seurat object.
+2. `02_qc_cluster_marker.R`  
+   Perform quality control, normalization, dimensional reduction, clustering, UMAP visualization, marker gene analysis and immune marker visualization.
 
 ## Directory structure
 
 ```text
-scRNAseq-system-immunology-demo-学生版/
+scRNAseq-system-immunology-demo-2026101412/
 ├── README.md
 ├── .gitignore
 ├── scripts/
@@ -34,7 +35,7 @@ scRNAseq-system-immunology-demo-学生版/
 ├── figures/
 │   └── figure1/
 └── docs/
-	└── analysis_notes.md
+    └── analysis_notes.md
 ```
 
 ## Input data
@@ -64,13 +65,12 @@ Main output files include:
 results/objects/01_raw_seurat_object.rds
 results/objects/02_processed_seurat_object.rds
 results/tables/cluster_markers.csv
-figures/figure1/QC_violin_before_filter.pdf
+figures/figure1/QC_violin_before_filtering.pdf
 figures/figure1/UMAP_clusters.pdf
 figures/figure1/marker_dotplot.pdf
-figures/figure1/featureplot_markers.pdf
+figures/figure1/featureplot_marker_genes.pdf
 ```
 
 ## Notes
 
 Large sequencing data and large Seurat objects are not uploaded to GitHub. This repository stores code, documentation, and small result files only.
-```
